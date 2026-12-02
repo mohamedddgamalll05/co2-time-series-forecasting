@@ -1,0 +1,166 @@
+{
+ "data": {
+  "source": "statsmodels.datasets.co2 (Mauna Loa weekly, averaged to monthly)",
+  "months": 526,
+  "start": "1958-03-01",
+  "end": "2001-12-01",
+  "train_months": 420,
+  "test_months": 106,
+  "test_start": "1993-03-01"
+ },
+ "protocol_A_multi_step": [
+  {
+   "model": "LSTM on differences (recursive)",
+   "MAE_ppm": 1.933,
+   "RMSE_ppm": 2.305
+  },
+  {
+   "model": "Seasonal naive + drift",
+   "MAE_ppm": 2.123,
+   "RMSE_ppm": 2.533
+  },
+  {
+   "model": "SARIMA(2, 1, 0)x(0, 1, 1, 12)",
+   "MAE_ppm": 2.801,
+   "RMSE_ppm": 3.272
+  },
+  {
+   "model": "LSTM (recursive)",
+   "MAE_ppm": 4.923,
+   "RMSE_ppm": 5.737
+  },
+  {
+   "model": "Naive",
+   "MAE_ppm": 7.434,
+   "RMSE_ppm": 8.687
+  },
+  {
+   "model": "Seasonal naive",
+   "MAE_ppm": 7.927,
+   "RMSE_ppm": 9.126
+  },
+  {
+   "model": "ARIMA(2,1,1) (original)",
+   "MAE_ppm": 8.601,
+   "RMSE_ppm": 9.838
+  }
+ ],
+ "protocol_B_one_step": [
+  {
+   "model": "SARIMA(2, 1, 0)x(0, 1, 1, 12)",
+   "MAE_ppm": 0.242,
+   "RMSE_ppm": 0.293
+  },
+  {
+   "model": "LSTM on differences",
+   "MAE_ppm": 0.246,
+   "RMSE_ppm": 0.318
+  },
+  {
+   "model": "ARIMA(2,1,1) (original)",
+   "MAE_ppm": 0.545,
+   "RMSE_ppm": 0.691
+  },
+  {
+   "model": "Naive",
+   "MAE_ppm": 1.13,
+   "RMSE_ppm": 1.268
+  },
+  {
+   "model": "Seasonal naive",
+   "MAE_ppm": 1.631,
+   "RMSE_ppm": 1.787
+  },
+  {
+   "model": "LSTM",
+   "MAE_ppm": 2.256,
+   "RMSE_ppm": 2.555
+  }
+ ],
+ "sarima_selection_top5": [
+  {
+   "order": [
+    2,
+    1,
+    0
+   ],
+   "seasonal": [
+    0,
+    1,
+    1,
+    12
+   ],
+   "aic": -4359.3
+  },
+  {
+   "order": [
+    1,
+    1,
+    0
+   ],
+   "seasonal": [
+    1,
+    1,
+    1,
+    12
+   ],
+   "aic": -4357.9
+  },
+  {
+   "order": [
+    1,
+    1,
+    0
+   ],
+   "seasonal": [
+    0,
+    1,
+    1,
+    12
+   ],
+   "aic": -4357.1
+  },
+  {
+   "order": [
+    1,
+    1,
+    1
+   ],
+   "seasonal": [
+    0,
+    1,
+    1,
+    12
+   ],
+   "aic": -4356.2
+  },
+  {
+   "order": [
+    0,
+    1,
+    1
+   ],
+   "seasonal": [
+    1,
+    1,
+    1,
+    12
+   ],
+   "aic": -4356.1
+  }
+ ],
+ "sarima_ljung_box": {
+  "lag_12": {
+   "stat": 19.56,
+   "p": 0.0758
+  },
+  "lag_24": {
+   "stat": 33.03,
+   "p": 0.1033
+  }
+ },
+ "lstm_epochs_trained": 25,
+ "lstm_diff_epochs_trained": 200,
+ "ljung_box_burn_in_months": 25,
+ "runtime_s": 1328.7
+}

@@ -1,0 +1,7 @@
+model,MAE_ppm,RMSE_ppm
+"SARIMA(2, 1, 0)x(0, 1, 1, 12)",0.242,0.293
+LSTM on differences,0.246,0.318
+"ARIMA(2,1,1) (original)",0.545,0.691
+Naive,1.13,1.268
+Seasonal naive,1.631,1.787
+LSTM,2.256,2.555

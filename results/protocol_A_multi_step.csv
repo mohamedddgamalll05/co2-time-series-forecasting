@@ -1,0 +1,8 @@
+model,MAE_ppm,RMSE_ppm
+LSTM on differences (recursive),1.933,2.305
+Seasonal naive + drift,2.123,2.533
+"SARIMA(2, 1, 0)x(0, 1, 1, 12)",2.801,3.272
+LSTM (recursive),4.923,5.737
+Naive,7.434,8.687
+Seasonal naive,7.927,9.126
+"ARIMA(2,1,1) (original)",8.601,9.838
