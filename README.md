@@ -77,4 +77,4 @@ results/                     metrics.json and protocol tables (CSV)
 
 ## Credits and licensing
 - **Code:** MIT. The Mauna Loa data was collected by Scripps/NOAA and is distributed with statsmodels.
-- The re-evaluation code and this README were written with AI assistance (Claude). See `CHANGELOG.md`.
+- The re-evaluation code and this README were written with AI assistance. See `CHANGELOG.md`.

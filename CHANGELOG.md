@@ -1,7 +1,7 @@
 # Changelog
 
 ## 2026-12 — Portfolio release: re-evaluation (AI-assisted)
-Made with AI assistance (Claude) and checked against the original notebook's outputs.
+Made with AI assistance and checked against the original notebook's outputs.
 - **Fixed an unfair comparison:** ARIMA had been scored multi-step and the LSTM one-step-ahead, on different windows. All models are now scored on the same 106 test months under both protocols.
 - **Fixed scaler leakage:** the LSTM's MinMaxScaler had been fitted on the full series, test data included. It is now fitted on training data only.
 - **Fixed the residual check:** Ljung-Box had included the model's start-up residuals, giving p = 1.0. They are now excluded (25 months).
